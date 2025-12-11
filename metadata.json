@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Forge: Startup Architect",
+  "description": "A meta-tool designed to help you win the 'Prompt to Prototype' challenge. It generates startup ideas, refines your prompts, and architects the technical stack using Gemini's advanced reasoning.",
+  "requestFramePermissions": []
+}
